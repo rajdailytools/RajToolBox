@@ -5,6 +5,7 @@ import { Breadcrumb } from '../components/ui/Breadcrumb';
 import { JsonFormatterWorkspace } from '../tools/components/JsonFormatterWorkspace';
 import { AuthorBox } from '../components/ui/AuthorBox';
 import { RelatedTools } from '../components/ui/RelatedTools';
+import { AdSlot } from '../components/ads/AdSlot';
 import {
   FileCode,
   ShieldCheck,
@@ -257,9 +258,12 @@ export const JsonFormatterPage: React.FC<JsonFormatterPageProps> = ({ tool }) =>
       </div>
 
       {/* 3. CORE WORKSPACE CARD */}
-      <div className="bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] rounded-3xl shadow-sm p-6 sm:p-8 mb-10">
+      <div className="bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] rounded-3xl shadow-sm p-6 sm:p-8 mb-8">
         <JsonFormatterWorkspace />
       </div>
+
+      {/* Safe Responsive Ad Placement Below Tool Workspace (728x90 Desktop / 320x50 Mobile) */}
+      <AdSlot placement="toolAfterWorkspace" variant="responsive-banner" />
 
       {/* 4. VISUAL PIPELINE FLOWCHART */}
       <section className="my-10 p-6 sm:p-8 rounded-3xl bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] shadow-2xs">
@@ -468,6 +472,9 @@ export const JsonFormatterPage: React.FC<JsonFormatterPageProps> = ({ tool }) =>
           </table>
         </div>
       </section>
+
+      {/* Safe Mid-Content 300x250 Rectangle Banner */}
+      <AdSlot placement="toolMidContent" variant="rectangle" />
 
       {/* 8. COMMON JSON ERRORS & HOW TO FIX THEM */}
       <section className="my-8 rounded-3xl border border-[#E4E4E7] dark:border-[#27272A] bg-white dark:bg-[#18181B] p-6 sm:p-8 shadow-2xs space-y-4">

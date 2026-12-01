@@ -5,6 +5,7 @@ import { Breadcrumb } from '../components/ui/Breadcrumb';
 import { SupremeCourtCourtMasterAgeCalculatorTool } from '../tools/components/SupremeCourtCourtMasterAgeCalculatorTool';
 import { AuthorBox } from '../components/ui/AuthorBox';
 import { RelatedTools } from '../components/ui/RelatedTools';
+import { AdSlot } from '../components/ads/AdSlot';
 import { RajToolBoxLogo } from '../components/RajToolBoxLogo';
 import {
   Scale,
@@ -255,9 +256,12 @@ export const SupremeCourtCourtMasterAgeCalculatorPage: React.FC<SupremeCourtCour
       </div>
 
       {/* 3. INTERACTIVE CALCULATOR WORKSPACE */}
-      <div className="bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] rounded-2xl sm:rounded-3xl shadow-sm p-3.5 sm:p-6 lg:p-8 mb-10 min-w-0 w-full max-w-full">
+      <div className="bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] rounded-2xl sm:rounded-3xl shadow-sm p-3.5 sm:p-6 lg:p-8 mb-8 min-w-0 w-full max-w-full">
         <SupremeCourtCourtMasterAgeCalculatorTool />
       </div>
+
+      {/* Safe Responsive Ad Placement Below Tool Workspace (728x90 Desktop / 320x50 Mobile) */}
+      <AdSlot placement="toolAfterWorkspace" variant="responsive-banner" />
 
       {/* 4. VISUAL ELIGIBILITY DECISION FLOWCHART */}
       <section className="my-10 min-w-0 w-full space-y-4">
@@ -455,6 +459,9 @@ export const SupremeCourtCourtMasterAgeCalculatorPage: React.FC<SupremeCourtCour
           </table>
         </div>
       </section>
+
+      {/* Safe Mid-Content 300x250 Rectangle Banner */}
+      <AdSlot placement="toolMidContent" variant="rectangle" />
 
       {/* 6. COMPLETE SELECTION SCHEME OF EXAMINATION */}
       <section className="my-10 rounded-2xl sm:rounded-3xl border border-[#E4E4E7] dark:border-[#27272A] bg-white dark:bg-[#18181B] p-4 sm:p-8 shadow-xs min-w-0 w-full space-y-4">

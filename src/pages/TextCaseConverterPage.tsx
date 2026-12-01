@@ -5,6 +5,7 @@ import { Breadcrumb } from '../components/ui/Breadcrumb';
 import { TextCaseConverterTool } from '../tools/components/TextCaseConverterTool';
 import { AuthorBox } from '../components/ui/AuthorBox';
 import { RelatedTools } from '../components/ui/RelatedTools';
+import { AdSlot } from '../components/ads/AdSlot';
 import {
   Type,
   ShieldCheck,
@@ -283,9 +284,12 @@ export const TextCaseConverterPage: React.FC<TextCaseConverterPageProps> = ({ to
       </div>
 
       {/* 3. INTERACTIVE CONVERTER TOOL COMPONENT */}
-      <div className="mb-12">
+      <div className="mb-8">
         <TextCaseConverterTool />
       </div>
+
+      {/* Safe Responsive Ad Placement Below Tool Workspace (728x90 Desktop / 320x50 Mobile) */}
+      <AdSlot placement="toolAfterWorkspace" variant="responsive-banner" />
 
       {/* 4. HOW TO USE (STEP BY STEP) */}
       <section className="p-6 rounded-3xl bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] mb-8 space-y-4 shadow-2xs">
@@ -415,6 +419,9 @@ export const TextCaseConverterPage: React.FC<TextCaseConverterPageProps> = ({ to
           </table>
         </div>
       </section>
+
+      {/* Safe Mid-Content 300x250 Rectangle Banner */}
+      <AdSlot placement="toolMidContent" variant="rectangle" />
 
       {/* 7. REAL LIFE EXAMPLES */}
       <section className="p-6 rounded-3xl bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] mb-8 space-y-4 shadow-2xs">

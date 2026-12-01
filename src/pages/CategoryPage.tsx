@@ -6,6 +6,7 @@ import { ToolCard } from '../components/ui/ToolCard';
 import { Breadcrumb } from '../components/ui/Breadcrumb';
 import { IconRenderer } from '../components/common/IconRenderer';
 import { FAQAccordion } from '../components/ui/FAQAccordion';
+import { AdSlot } from '../components/ads/AdSlot';
 import { Search, Sparkles } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 
@@ -117,6 +118,9 @@ export const CategoryPage: React.FC<CategoryPageProps> = ({ category }) => {
           </div>
         )}
       </div>
+
+      {/* Safe Responsive Banner Below Category Tools Grid */}
+      <AdSlot placement="categoryAfterGrid" variant="responsive-banner" />
 
       {/* Related Categories */}
       <div className="my-12">

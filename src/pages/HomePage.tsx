@@ -6,6 +6,7 @@ import { ToolCard } from '../components/ui/ToolCard';
 import { IconRenderer } from '../components/common/IconRenderer';
 import { AuthorBox } from '../components/ui/AuthorBox';
 import { FAQAccordion } from '../components/ui/FAQAccordion';
+import { AdSlot } from '../components/ads/AdSlot';
 import {
   Search,
   Sparkles,
@@ -315,6 +316,11 @@ export const HomePage: React.FC = () => {
           </div>
         </div>
       </section>
+
+      {/* Single Subtle Responsive Banner Lower on Homepage (728x90 Desktop / 320x50 Mobile) */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <AdSlot placement="homeBetweenSections" variant="responsive-banner" className="my-0" />
+      </div>
 
       {/* 5. WHY RAJTOOLBOX */}
       <section className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">

@@ -5,6 +5,7 @@ import { Breadcrumb } from '../components/ui/Breadcrumb';
 import { QrCodeGeneratorWorkspace } from '../tools/components/QrCodeGeneratorWorkspace';
 import { AuthorBox } from '../components/ui/AuthorBox';
 import { RelatedTools } from '../components/ui/RelatedTools';
+import { AdSlot } from '../components/ads/AdSlot';
 import { RajToolBoxLogo } from '../components/RajToolBoxLogo';
 import { useApp } from '../context/AppContext';
 import {
@@ -303,9 +304,12 @@ export const QrCodeGeneratorPage: React.FC<QrCodeGeneratorPageProps> = ({ tool }
       </div>
 
       {/* 3. INTERACTIVE TOOL WORKSPACE (Immediately visible and accessible) */}
-      <div className="bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] rounded-2xl sm:rounded-3xl shadow-sm p-3.5 sm:p-6 lg:p-8 mb-10 sm:mb-12 min-w-0 w-full max-w-full">
+      <div className="bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] rounded-2xl sm:rounded-3xl shadow-sm p-3.5 sm:p-6 lg:p-8 mb-8 min-w-0 w-full max-w-full">
         <QrCodeGeneratorWorkspace />
       </div>
+
+      {/* Safe Responsive Ad Placement Below Tool Workspace (728x90 Desktop / 320x50 Mobile) */}
+      <AdSlot placement="toolAfterWorkspace" variant="responsive-banner" />
 
       {/* 4. FLOWCHARTS SECTION */}
       <section className="my-12 space-y-8">
@@ -619,6 +623,9 @@ export const QrCodeGeneratorPage: React.FC<QrCodeGeneratorPageProps> = ({ tool }
             </table>
           </div>
         </section>
+
+        {/* Safe Mid-Content 300x250 Rectangle Banner */}
+        <AdSlot placement="toolMidContent" variant="rectangle" className="my-0" />
 
         {/* H2: Static vs Dynamic QR Codes (Honest Comparison Table) */}
         <section className="p-4 sm:p-8 rounded-2xl sm:rounded-3xl border border-[#E4E4E7] dark:border-[#27272A] bg-white dark:bg-[#18181B] shadow-xs min-w-0 w-full">

@@ -5,6 +5,7 @@ import { Breadcrumb } from '../components/ui/Breadcrumb';
 import { ImageCompressorTool } from '../tools/components/ImageCompressorTool';
 import { AuthorBox } from '../components/ui/AuthorBox';
 import { RelatedTools } from '../components/ui/RelatedTools';
+import { AdSlot } from '../components/ads/AdSlot';
 import {
   ImageIcon,
   ShieldCheck,
@@ -663,7 +664,7 @@ export const ImageCompressorPage: React.FC<ImageCompressorPageProps> = ({ tool }
       </div>
 
       {/* 4. INTERACTIVE TOOL COMPONENT */}
-      <div className="mb-12">
+      <div className="mb-8">
         <ImageCompressorTool
           controlledTargetPreset={activeTargetPreset}
           onTargetPresetChange={setActiveTargetPreset}
@@ -671,6 +672,9 @@ export const ImageCompressorPage: React.FC<ImageCompressorPageProps> = ({ tool }
           onCompressionModeChange={setCompressionMode}
         />
       </div>
+
+      {/* Safe Responsive Ad Placement Below Tool Workspace (728x90 Desktop / 320x50 Mobile) */}
+      <AdSlot placement="toolAfterWorkspace" variant="responsive-banner" />
 
       {/* 5. HOW TO USE */}
       <section className="p-6 rounded-3xl bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] mb-8 space-y-4 shadow-2xs">
@@ -864,6 +868,9 @@ export const ImageCompressorPage: React.FC<ImageCompressorPageProps> = ({ tool }
           ))}
         </div>
       </section>
+
+      {/* Safe Mid-Content 300x250 Rectangle Banner */}
+      <AdSlot placement="toolMidContent" variant="rectangle" />
 
       {/* 10. WHEN TO USE & WHEN NOT TO USE */}
       <section className="grid grid-cols-1 md:grid-cols-2 gap-6 mb-8">

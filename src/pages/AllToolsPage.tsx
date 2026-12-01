@@ -2,6 +2,7 @@ import React, { useState } from 'react';
 import { TOOLS_REGISTRY } from '../data/tools';
 import { CATEGORIES_LIST } from '../data/categories';
 import { ToolCard } from '../components/ui/ToolCard';
+import { AdSlot } from '../components/ads/AdSlot';
 import { Search, Filter, Layers, Sparkles } from 'lucide-react';
 
 export const AllToolsPage: React.FC = () => {
@@ -108,6 +109,9 @@ export const AllToolsPage: React.FC = () => {
           <p className="text-xs text-[#71717A] mt-1">Try clearing your search query or choosing another category filter.</p>
         </div>
       )}
+
+      {/* Safe Responsive Banner Below Tools Catalog */}
+      <AdSlot placement="categoryAfterGrid" variant="responsive-banner" className="mt-10 mb-0" />
     </div>
   );
 };

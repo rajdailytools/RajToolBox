@@ -5,6 +5,7 @@ import { Breadcrumb } from '../components/ui/Breadcrumb';
 import { PdfCompressorTool } from '../tools/components/PdfCompressorTool';
 import { AuthorBox } from '../components/ui/AuthorBox';
 import { RelatedTools } from '../components/ui/RelatedTools';
+import { AdSlot } from '../components/ads/AdSlot';
 import {
   FileText,
   ShieldCheck,
@@ -607,9 +608,12 @@ export const PdfCompressorPage: React.FC<PdfCompressorPageProps> = ({ tool }) =>
       </div>
 
       {/* 4–10. ACTUAL WORKING PDF COMPRESSOR COMPONENT */}
-      <div className="bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] rounded-2xl shadow-sm p-6 sm:p-8 mb-12">
+      <div className="bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] rounded-2xl shadow-sm p-6 sm:p-8 mb-8">
         <PdfCompressorTool />
       </div>
+
+      {/* Safe Responsive Ad Placement Below Tool Workspace (728x90 Desktop / 320x50 Mobile) */}
+      <AdSlot placement="toolAfterWorkspace" variant="responsive-banner" />
 
       {/* 11. HOW TO USE SECTION */}
       <section className="my-10 rounded-2xl border border-[#FACC15]/40 bg-[#FFFDF7] dark:bg-[#151519] p-6 sm:p-8 shadow-xs">
@@ -799,6 +803,9 @@ export const PdfCompressorPage: React.FC<PdfCompressorPageProps> = ({ tool }) =>
           </div>
         </div>
       </section>
+
+      {/* Safe Mid-Content 300x250 Rectangle Banner */}
+      <AdSlot placement="toolMidContent" variant="rectangle" />
 
       {/* 15. QUALITY VS FILE SIZE */}
       <section className="my-10 rounded-2xl border border-[#E4E4E7] dark:border-[#27272A] bg-white dark:bg-[#18181B] p-6 sm:p-8 shadow-xs">

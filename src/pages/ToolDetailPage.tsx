@@ -11,6 +11,7 @@ import { VisualWorkflowDiagram } from '../components/ui/VisualWorkflowDiagram';
 import { FormulaBox } from '../components/ui/FormulaBox';
 import { VisualGraphBox } from '../components/ui/VisualGraphBox';
 import { ToolDispatcher } from '../tools/ToolDispatcher';
+import { AdSlot } from '../components/ads/AdSlot';
 import { Bookmark, ShieldCheck, Zap } from 'lucide-react';
 import { useApp } from '../context/AppContext';
 import { PdfCompressorPage } from './PdfCompressorPage';
@@ -108,9 +109,12 @@ export const ToolDetailPage: React.FC<ToolDetailPageProps> = ({ tool }) => {
       </div>
 
       {/* 10. PREMIUM TOOL INTERFACE CARD (Immediately visible) */}
-      <div className="bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] rounded-2xl shadow-sm p-6 sm:p-8 mb-10">
+      <div className="bg-white dark:bg-[#18181B] border border-[#E4E4E7] dark:border-[#27272A] rounded-2xl shadow-sm p-6 sm:p-8 mb-8">
         <ToolDispatcher tool={tool} />
       </div>
+
+      {/* Safe Responsive Ad Placement Below Tool Workspace (728x90 Desktop / 320x50 Mobile) */}
+      <AdSlot placement="toolAfterWorkspace" variant="responsive-banner" />
 
       {/* 11. HOW TO USE BOX (Yellow-accented) */}
       <HowToUseBox toolName={tool.name} steps={tool.howToSteps} />
@@ -137,6 +141,9 @@ export const ToolDetailPage: React.FC<ToolDetailPageProps> = ({ tool }) => {
           {tool.howItWorks}
         </p>
       </section>
+
+      {/* Safe Mid-Content 300x250 Rectangle Banner */}
+      <AdSlot placement="toolMidContent" variant="rectangle" />
 
       {/* 15. FORMULA SECTION (Where mathematically applicable) */}
       {tool.formula && <FormulaBox formula={tool.formula} />}

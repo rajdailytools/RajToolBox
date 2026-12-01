@@ -4,6 +4,7 @@ import { ExamFinderSection } from '../components/discovery/ExamFinderSection';
 import { ToolCard } from '../components/ui/ToolCard';
 import { FAQAccordion } from '../components/ui/FAQAccordion';
 import { AuthorBox } from '../components/ui/AuthorBox';
+import { AdSlot } from '../components/ads/AdSlot';
 import { IconRenderer } from '../components/common/IconRenderer';
 import { getToolsByCategory } from '../data/tools';
 import { CATEGORIES, CATEGORIES_LIST } from '../data/categories';
@@ -170,6 +171,9 @@ export const ExamToolsLandingPage: React.FC = () => {
           ))}
         </div>
       </section>
+
+      {/* Safe Responsive Banner Below Exam Tools Grid */}
+      <AdSlot placement="categoryAfterGrid" variant="responsive-banner" className="my-0" />
 
       {/* 5. Related Study & Preparation Tools */}
       {studyTools.length > 0 && (
